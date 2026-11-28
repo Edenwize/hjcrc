@@ -4,7 +4,7 @@
 
 ![civil structure](images/50_civil-structure-thru-ages.svg){width=15%}
 
-<p align="center">
+<p align="right">
   <img src="images/50_civil-structure-thru-ages.svg" alt="Alt text" width="15%">
 </p>
 
