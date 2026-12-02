@@ -48,7 +48,7 @@ My story? I'll save the details but I will say that I live by scraps and have be
 
 ----
 
-Jacob (solo, uno, the Deceiver the Bible proudly calls him) more absent… I feel better. By being alone he defined policies for both sides (male/female). But being male, Hebrew-influenced the male side predominate[d|s]. The rewards he got make some non-balanced things remain.
+Jacob (solo, uno, the Deceiver the Bible proudly calls him) more absent… I feel better. By being alone he defined policies for both sides (male/female). But being male, Hebrew-influenced the male side predominate[d|s]. The rewards he got make some non-balanced policies remain.
 
 [^00]: Version: 00_2026-10-15; Online: <https://github.com/Edenwize/hjcrc/blob/main/index.md> <https://bit.ly/HJCSIC_MW> <https://bit.l,y/HJCSIC> BITLY ACCOUNT BROKE.
 
