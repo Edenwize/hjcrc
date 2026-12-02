@@ -4,10 +4,6 @@
 
 ![civil structure](images/50_civil-structure-thru-ages.svg){width=15%}
 
-<p align="right">
-  <img src="images/50_civil-structure-thru-ages.svg" alt="Alt text" width="15%">
-</p>
-
 Human civilization was once a natural order. Then, 4100 years ago, the Hebrew 'religion' started their system. The system is extraordinarily selfish, very secretive, and (to the ignorant) menacingly deadly. The Hebrews (and the Catholics—a sect from their start) protect the system ruthlessly. To the insiders, it's silence they encourage, and to the outsiders, it's knowledge they obfuscate. It has become so prevalent they expect to get world-rule from it.
 
 The system is a reckless, compounding, and progressive form of underwriting/buyoffs[^03]. Simply put, they underwrite narcissistic males for an era of fifty years, then they underwrite selfish females for an era fifty years. These underwritten people with preternatural protection become severely hormonal and demented. Their behavior results in inevitable social clashes. Protection from the clashes is created with a subversive policy on the martyr. The people that support these policies gather inclusion. These policies grow alluringly to the respective sex of the age, and the desperate. After fifty years of them they build to sexual extremes: a hunt on one end, and over-nurturing on another. The system after 4100 years is fine-tuned, dichotomous, and extraordinarily deadly. The Catholics, who are still ignorant of the Hebrew's secret, get their inclusion by copying the Hebrews with additional psychosis (they also contain the yokels: corralling the naturals and sacrificing the stragglers).
@@ -52,7 +48,7 @@ My story? I'll save the details but I will say that I live by scraps and have be
 
 ----
 
-Jacob (solo, uno, the Deceiver the Bible calls him) more absent… I feel better. By being alone he defined policies for both sides (male/female). But being male, Hebrew-influenced the male side predominate[d|s]. The rewards he got and some non-balanced things remain.
+Jacob (solo, uno, the Deceiver the Bible proudly calls him) more absent… I feel better. By being alone he defined policies for both sides (male/female). But being male, Hebrew-influenced the male side predominate[d|s]. The rewards he got make some non-balanced things remain.
 
 [^00]: Version: 00_2026-10-15; Online: <https://github.com/Edenwize/hjcrc/blob/main/index.md> <https://bit.ly/HJCSIC_MW> <https://bit.l,y/HJCSIC> BITLY ACCOUNT BROKE.
 
