@@ -1,6 +1,6 @@
 The Judeo-Catholic system has been around for a long time. It's details need better explanation.
 
-I wrote this document in markdown to allow easy editing. The raw document is titled [hjcrc.md](https://github.com/EdenWise/hjcrc/blob/main/index.md)
+I wrote this document in markdown to allow easy editing. The raw document is titled [index.md](https://github.com/EdenWise/hjcrc/blob/main/index.md)
 
 I list the steps below that I take to convert it to a Microsoft Word document. It will look like one I have [here](https://raw.githubusercontent.com/Edenwize/hjcrc/refs/heads/main/HJCSIC.docx).
 
