@@ -18,16 +18,16 @@ DATE=$(date +%Y-%m-%d)
 #}
 
 # Convert
-# Pandoc keeps SVGs now but reqs. Office365
+# Pandoc keeps SVGs now but needs Office365
 pandoc $FILE_MD     \
   --from markdown   \
-  --to    docx      \
+  --to   docx       \
   --dpi=300         \
   --wrap=none       \
-  --output $FILE_DC \
+  --output $FILE_DC   \
   --reference-doc=template.docx
 #  --lua-filter=svg-to-png.lua \
-
+# +link_+implicit_figures +implicit_figures gfm
 
 # Help for Git
 #
