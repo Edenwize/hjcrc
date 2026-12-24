@@ -1,6 +1,6 @@
 # The Message of the Judeo-Catholic Bible[^00]
 
-**Warning:** *The system described herein attacks natural boundaries to build power and pleasure. It's effects account for much of the world's morbidity. Please read with respect for life—particularly for those less fortunate.*
+**Warning:** *The system described herein crosses natural boundaries by rewarding selfish behavior. The effect of which leads to much of the world's premature morbidity. Please read with respect for life—particularly for those less fortunate.*
 
 ![civil structure](images/50_civil-structure-thru-ages.svg){width=15%}
 
@@ -8,7 +8,7 @@
 
 Human civilization was once a natural order. Then, 4100 years ago, the Hebrew 'religion' started their system. The system is extraordinarily selfish, very secretive, and (to the ignorant) menacingly deadly. The Hebrews (and the Catholics—a sect from their start) protect the system ruthlessly. To the insiders, it's silence they encourage, and to the outsiders, it's knowledge they obfuscate. It has become so prevalent they expect to get world-rule from it.
 
-The system is a reckless, compounding, and progressive form of underwriting/buyoffs[^03]. Simply put, they underwrite narcissistic males for an era of fifty years, then they underwrite selfish females for an era fifty years. These underwritten people with preternatural protection become severely hormonal and demented. Their behavior results in inevitable social clashes. Protection from the clashes is created with a subversive policy on the martyr. The people that support these policies gather inclusion. These policies grow alluringly to the respective sex of the age, and the desperate. After fifty years of them they build to sexual extremes: a hunt on one end, and over-nurturing on another. The system after 4100 years is fine-tuned, dichotomous, and extraordinarily deadly. The Catholics get their inclusion (ignorant of the Hebrew's secret) by psychotically copying the Hebrews (the most prevalent of these is offering people as sacrifices).
+The system is a reckless, compounding, and progressive form of underwriting/buyoffs[^03]. Simply put, they underwrite narcissistic males for an era of fifty years, then they underwrite selfish females for an era fifty years. This preternatural protection creates a high amount of self-first thinking, makes them hormonal, and over time demented from societal needs. Their insularity results in inevitable social clashes. Protection from the clashes is created with a subversive policy on the martyr. The people that support these policies gather inclusion. These policies grow alluringly to the respective sex of the age, and the desperate. After fifty years of them they build to sexual extremes: a hunt on one end, and over-nurturing on another. The system after 4100 years is fine-tuned, dichotomous, and extraordinarily deadly. The Catholics get their inclusion (ignorant of the Hebrew's secret) by psychotically copying the Hebrews (the most prevalent of these is offering people as sacrifices).
 
 ## How this writing became possible.
 
@@ -72,5 +72,5 @@ Jacob (solo, uno, the Deceiver the Bible proudly calls him) more absent… I fee
 
 [^28]: Starting in Genesis 2, pronouns can be intentionally and completely deceptive—particularly regarding gender.
 
-[^29]: Eve's name is a complete lie in the Hebrew Code.
+[^29]: Eve's name (E V E) is a complete lie in the Hebrew Code. It gets [taken out](https://en.wikipedia.org/wiki/She%27s_Always_a_Woman) during a flood.
 
