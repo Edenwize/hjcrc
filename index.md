@@ -1,6 +1,6 @@
 # The Message of the Judeo-Catholic Bible[^00]
 
-**Warning:** *The system described herein crosses natural boundaries by rewarding selfish behavior. The effect of which leads to much of the world's premature morbidity. Please read with respect for life—particularly for those less fortunate.*
+**Note:** *The system described herein rewards selfish behavior resulting in the innocent having natural boundaries crossed. It's multi-millennia effect causes much of the world's premature morbidity. Please read with respect for the less fortunate.*
 
 ![civil structure](images/50_civil-structure-thru-ages.svg){width=15%}
 
@@ -50,7 +50,8 @@ My story? I'll save the details but I will say that I live by scraps and have be
 
 ----
 
-Jacob (solo, uno, the Deceiver the Bible proudly calls him) more absent… I feel better. By being alone he defined policies for both sides (male/female). But being male, Hebrew-influenced the male side predominate[d|s]. The rewards he got make some non-balanced policies remain.
+* Jacob (solo, uno, the Deceiver the Bible says) more absent… has left. Good and bad.I feel better in ways, less overhead, some good feelings there. By being alone he defined policies for both sides (male/female). But being male, Hebrew-influenced, the age, the male side predominate[d|s]. The rewards he got make some non-balanced policies remain. It happens to all but us mucks, but to be underwritten without it's knowledge or how much *can* severely hamper civilization. Jacob though an Angel believed in 'pure' was about as fair as I could imagine he could be.
+* Dealing a lot with Catholics now.
 
 [^00]: Version: 00_2026-10-15; Online: <https://github.com/Edenwize/hjcrc/blob/main/index.md> <https://bit.ly/HJCSIC_MW> <https://bit.l,y/HJCSIC> BITLY ACCOUNT BROKE.
 
