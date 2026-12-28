@@ -2,7 +2,7 @@
 
 **Note:** *The system described herein rewards selfish behavior resulting in the innocent having natural boundaries crossed. It's multi-millennia effect causes much of the world's premature morbidity. Please read with respect for the less fortunate.*
 
-![civil structure](images/50_civil-structure-thru-ages.svg width=45px )
+![civil structure](images/50_civil-structure-thru-ages.svg)
 
 <!-- <img src="images/50_civil-structure-thru-ages.svg" alt="Civil Structure" align="right" width="15%"> -->
 
