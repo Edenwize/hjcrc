@@ -50,7 +50,7 @@ My story? I'll save the details but I will say that I live by scraps and have be
 
 ----
 
-* Jacob (solo, uno, the Deceiver the Bible says) more absent… has left. Good and bad.I feel better in ways, less overhead, some good feelings there. By being alone he defined policies for both sides (male/female). But being male, Hebrew-influenced, the age, the male side predominate[d|s]. The rewards he got make some non-balanced policies remain. It happens to all but us mucks, but to be underwritten without it's knowledge or how much *can* severely hamper civilization. Jacob though an Angel believed in 'pure' was about as fair as I could imagine he could be.
+* Jacob (solo, uno, the Deceiver the Bible says) more absent… has left. Good and bad.I feel better in ways, less overhead, some good feelings there. By being alone he defined policies for both sides (male/female). But being male, Hebrew-influenced, the age, the male side predominate[d|s]. The rewards he got make some non-balanced policies remain. His 13-year old male-tude intentionally hijacked my mother's discretion, upset any balance of power, and started the flood. It happens to all (but us mucks) to be underwritten without it's knowledge or how much *can* severely hamper civilization. Jacob though an Angel believed in 'pure' was about as fair as I could imagine he could be.
 * Dealing a lot with Catholics now.
 
 [^00]: Version: 00_2026-10-15; Online: <https://github.com/Edenwize/hjcrc/blob/main/index.md> <https://bit.ly/HJCSIC_MW> <https://bit.l,y/HJCSIC> BITLY ACCOUNT BROKE.
