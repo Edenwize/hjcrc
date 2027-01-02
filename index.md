@@ -1,6 +1,6 @@
 # The Message of the Judeo-Catholic Bible[^00]
 
-**Note:** *The system described herein rewards selfish behavior resulting in the innocent having natural boundaries crossed. It's multi-millennia effect causes much of the world's premature morbidity. Please read with respect for the less fortunate.*
+**Note:** *The system described herein rewards selfish behavior resulting in the innocent having their natural boundaries infringed. It's multi-millennia effect causes much of the their premature morbidity. Please read with respect for them.*
 
 ![civil structure](images/50_civil-structure-thru-ages.svg)
 
@@ -8,7 +8,7 @@
 
 Human civilization was once a natural order. Then, 4100 years ago, the Hebrew 'religion' started their system. The system is extraordinarily selfish, very secretive, and (to the ignorant) menacingly deadly. The Hebrews (and the Catholics—a sect from their start) protect the system ruthlessly. To the insiders, it's silence they encourage, and to the outsiders, it's knowledge they obfuscate. It has become so prevalent they expect to get world-rule from it.
 
-The system is a reckless, compounding, and progressive form of underwriting/buyoffs[^03]. Simply put, they underwrite narcissistic males for an era of fifty years, then they underwrite selfish females for an era fifty years. The preternatural protection it gives to it's recipients: creates a high amount of self-first thinking, makes them hormonal, and, from the needs of society over time, demented. Their insularity results in inevitable social clashes. Protection from the clashes is created with a subversive policy on the martyr. People that support these policies gather inclusion. These policies grow alluringly to the respective sex of the age, and the desperate. After fifty years of them they build to sexual extremes: a hunt on one end, and over-nurturing on another. The system after 4100 years is dichotomous, fine-tuned, and potentially deadly to the innocents. The Catholics, who have been allowed by the Hebrews to administer the female age, are ignorant of how the Hebrew's create their disturb buts get their inclusion by copying the Hebrews in mentally dangerous ways (the most prevalent of these is offering people as sacrifices).
+The system is a reckless, compounding, and progressive form of underwriting/buyoffs[^03]. Simply put, they underwrite narcissistic males for an era of fifty years, then they underwrite selfish females for an era fifty years. The preternatural protection it gives to it's recipients: creates a high amount of self-first thinking, makes them hormonal, and, from the needs of society over time, demented. Their insularity results in inevitable social clashes. Protection from the clashes is created with a subversive policy on the martyr. People that support these policies gather inclusion. These policies grow alluringly to the respective sex of the age, and the desperate. After fifty years of them they build to sexual extremes: a hunt on one end, and over-nurturing on another. The system after 4100 years is dichotomous, fine-tuned, and potentially deadly to the innocents. The Catholics are the people willing to act illicitly, make civilization suffer, and even suffer much themselves, to pander for admission (an overt example is, offering people as sacrifices).
 
 ## How this writing became possible.
 
